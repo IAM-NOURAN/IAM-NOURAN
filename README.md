@@ -1,57 +1,148 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nouran_Nasser</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=iam-nouran"><img src="https://www.gitskins.com/api/section/stats?username=iam-nouran&theme=github-dark&mode=dark" alt="iam-nouran's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=iam-nouran&theme=nightowl&hide_border=true&cache_seconds=86400" alt="iam-nouran's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=iam-nouran&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=iam-nouran&theme=github-dark&mode=dark" alt="Nouran_Nasser's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=iam-nouran&theme=github-dark&mode=dark" alt="iam-nouran's Activity Graph" />
-</p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=iam-nouran&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=iam-nouran&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=iam-nouran&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:4a3510&height=140&section=header">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:fdf6e3,100:e9d29a&height=140&section=header">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:fdf6e3,100:e9d29a&height=140&section=header">
 </picture>
 
+<table>
+<tr>
+<td width="200" align="center" valign="middle">
+
+<img src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=300&h=300&fit=cover&mask=circle&output=png" width="170" alt="Nouran"/>
+
+</td>
+<td valign="middle">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3500&pause=1200&color=D4A84B&vCenter=true&width=520&height=80&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Data+explorer+by+night">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3500&pause=1200&color=8A5A00&vCenter=true&width=520&height=80&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Data+explorer+by+night">
+  <img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=30&duration=3500&pause=1200&color=8A5A00&vCenter=true&width=520&height=80&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Data+explorer+by+night">
+</picture>
+
+<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=d4a84b" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-d4a84b?style=for-the-badge&logo=linkedin&logoColor=0d0d0d" alt="LinkedIn"/></a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## ✦ 01 · About
+
+> Hello, I'm **Nouran_Nasser**.
+
+Frontend / full-stack developer. Most of my work is in **CSS, JavaScript and SCSS**. Currently learning **Python** and **Front-End**, building small projects while mastering Git/GitHub.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☀️ By day
+- Studying
+- Building web projects
+- HTML · CSS · SCSS · JavaScript · React
+
+</td>
+<td width="50%" valign="top">
+
+### 🌙 By night
+- Exploring data
+- Machine learning notebooks
+- Python
+
+</td>
+</tr>
+</table>
+
+## ✦ 02 · Selected work
+
+> Products, not assignments.
+
+<table>
+<tr>
+<td>
+<a href="https://github.com/IAM-NOURAN/Contact-page-musuem-theme">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Contact-page-musuem-theme&bg_color=0d0d0d&border_color=3a2c0f&title_color=d4a84b&text_color=e8e2d0&icon_color=d4a84b&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Contact-page-musuem-theme&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+  <img alt="Contact-page-museum-theme" src="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Contact-page-musuem-theme&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+</picture>
+</a>
+</td>
+<td>
+<a href="https://github.com/huda-magdy/Web_Project">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=huda-magdy&repo=Web_Project&show_owner=true&bg_color=0d0d0d&border_color=3a2c0f&title_color=d4a84b&text_color=e8e2d0&icon_color=d4a84b&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=huda-magdy&repo=Web_Project&show_owner=true&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+  <img alt="Web_Project" src="https://github-readme-stats.vercel.app/api/pin/?username=huda-magdy&repo=Web_Project&show_owner=true&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+</picture>
+</a>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://github.com/IAM-NOURAN/E-commerce_withAPI">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=E-commerce_withAPI&bg_color=0d0d0d&border_color=3a2c0f&title_color=d4a84b&text_color=e8e2d0&icon_color=d4a84b&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=E-commerce_withAPI&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+  <img alt="E-commerce_withAPI" src="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=E-commerce_withAPI&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+</picture>
+</a>
+</td>
+<td>
+<a href="https://github.com/IAM-NOURAN/Four_card_feature">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Four_card_feature&bg_color=0d0d0d&border_color=3a2c0f&title_color=d4a84b&text_color=e8e2d0&icon_color=d4a84b&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Four_card_feature&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+  <img alt="Four_card_feature" src="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Four_card_feature&bg_color=fdf6e3&border_color=e0cf9f&title_color=8a5a00&text_color=3b2d1a&icon_color=8a5a00&border_radius=12">
+</picture>
+</a>
+</td>
+</tr>
+</table>
+
+## ✦ 03 · Toolkit
+
+> The tools I reach for.
+
 <div align="center">
-  <!---->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,react,python,git,github&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,react,python,git,github&theme=light">
+  <img alt="toolkit" src="https://skillicons.dev/icons?i=html,css,sass,js,react,python,git,github&theme=light">
+</picture>
+
 </div>
 
-<p align="center"><sub>Nouran_Nasser · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=iam-nouran">GitSkins</a></sub></p>
+## ✦ 04 · Commit log
+
+> A year of building.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=0d0d0d&border=3a2c0f&ring=d4a84b&fire=d4a84b&currStreakLabel=d4a84b&currStreakNum=e8e2d0&sideNums=e8e2d0&sideLabels=d4a84b&dates=8a8578&border_radius=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=fdf6e3&border=e0cf9f&ring=b8860b&fire=b8860b&currStreakLabel=8a5a00&currStreakNum=2a2118&sideNums=2a2118&sideLabels=8a5a00&dates=7a6a50&border_radius=12">
+  <img alt="streak" src="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=fdf6e3&border=e0cf9f&ring=b8860b&fire=b8860b&currStreakLabel=8a5a00&currStreakNum=2a2118&sideNums=2a2118&sideLabels=8a5a00&dates=7a6a50&border_radius=12">
+</picture>
+
+</div>
+
+## ✦ 05 · Connect
+
+> Let's build something worth explaining.
+
+<div align="center">
+
+<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=d4a84b" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-d4a84b?style=for-the-badge&logo=linkedin&logoColor=0d0d0d" alt="LinkedIn"/></a>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:4a3510,100:0d0d0d&height=100&section=footer">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e9d29a,100:fdf6e3&height=100&section=footer">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:e9d29a,100:fdf6e3&height=100&section=footer">
+</picture>
