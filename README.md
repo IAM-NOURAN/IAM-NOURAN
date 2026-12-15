@@ -6,8 +6,7 @@
 
 <img align="left" hspace="16" width="220" alt="Nouran" src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=500&h=500&fit=cover&mask=circle&output=png">
 
-<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=3000&pause=1000&color=E5383B&vCenter=true&width=460&height=150&lines=Nouran_Nasser;Software+Developer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
-
+<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=3000&pause=1000&color=E5383B&vCenter=true&width=480&height=150&lines=Nouran_Nasser;Software+Developer;Student+by+day+%2F+Code+explorer+by+night;With+great+code+comes+great+PRs">
 <br/>
 
 <a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0f?style=for-the-badge&logo=github&logoColor=e62429" alt="GitHub"/></a>
