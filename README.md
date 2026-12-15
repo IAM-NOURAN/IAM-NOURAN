@@ -6,7 +6,7 @@
 
 <img align="left" hspace="24" width="240" alt="Nouran" src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=500&h=500&fit=cover&mask=circle&output=png">
 
-<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=E5383B&vCenter=true&width=560&height=170&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
+<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=E5383B&vCenter=true&width=560&height=170&lines=Nouran_Nasser;Software+Developer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
 
 <br/>
 
@@ -23,11 +23,11 @@
 
 Student by day, code explorer by night. Experimenting in software dev & mastering Git/GitHub one commit at a time ⚡
 
-Most of my work is in **CSS, JavaScript and SCSS**, and I'm currently learning **Python** and **Front-End**.
+Most of my work is in **CSS, JavaScript, SCSS and React**, and I'm currently learning **Python** and **Front-End**.
 
-☀️ **By day** — studying and building web projects with HTML, CSS, SCSS, JavaScript and React.
+☀️ **By day** — studying for college
 
-🌙 **By night** — exploring data and machine learning with Python.
+🌙 **By night** — exploring software dev
 
 ## 🕷️ 02 · Selected work
 
