@@ -1,74 +1,105 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:4a3510&height=220&section=header&text=Nouran_Nasser&fontColor=d4a84b&fontSize=48&fontAlignY=38&desc=Frontend%20%7C%20Full-stack%20engineer&descColor=e8e2d0&descSize=18&descAlignY=58">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:fdf6e3,100:e9d29a&height=220&section=header&text=Nouran_Nasser&fontColor=8a5a00&fontSize=48&fontAlignY=38&desc=Frontend%20%7C%20Full-stack%20engineer&descColor=3b2d1a&descSize=18&descAlignY=58">
+  <img width="100%" alt="Nouran_Nasser" src="https://capsule-render.vercel.app/api?type=waving&color=0:fdf6e3,100:e9d29a&height=220&section=header&text=Nouran_Nasser&fontColor=8a5a00&fontSize=48&fontAlignY=38&desc=Frontend%20%7C%20Full-stack%20engineer&descColor=3b2d1a&descSize=18&descAlignY=58">
+</picture>
+
 <div align="center">
+
+☀️ *Student by day* &nbsp;·&nbsp; 🌙 *Data explorer by night*
+
+<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=d4a84b" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-d4a84b?style=for-the-badge&logo=linkedin&logoColor=0d0d0d" alt="LinkedIn"/></a>
+
+</div>
+
+<br/>
 
 <table>
 <tr>
-<td width="64%" align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=240&text=Nouran_Nasser&fontColor=d4a84b&fontSize=40&fontAlignY=42&desc=Frontend%20or%20full-stack%20engineer&descColor=e8e2d0&descSize=16&descAlignY=60" width="100%" alt="Nouran_Nasser"/>
+<td width="180" align="center" valign="top">
+
+<img src="https://github.com/IAM-NOURAN.png?size=300" width="150" alt="Nouran"/>
+
 </td>
-<td width="36%" align="center">
-<img src="https://github.com/IAM-NOURAN.png?size=400" width="230" alt="Nouran"/>
+<td valign="top">
+
+### 🐈 Hello, I'm Nouran
+
+Frontend / full-stack developer who loves clean CSS, small useful projects, and turning messy data into answers.
+
+☀️ **By day:** studying, building web projects with HTML, CSS, SCSS, JavaScript and React.
+🌙 **By night:** exploring data and machine learning with Python.
+
 </td>
 </tr>
 </table>
 
-<sub><i>Student by day • Data explorer by night • Currently learning: Python · FrontEnd · Build</i></sub>
+<br/>
 
-<br/><br/>
+## 01 · About
 
-<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/IAM--NOURAN-d4a84b?style=for-the-badge" alt="IAM-NOURAN"/></a>
+> Hello, I'm **Nouran_Nasser**.
 
-<br/><br/>
+Most of my work is in **CSS, JavaScript and SCSS**. Currently learning **Python** and **Front-End**, building small projects while mastering Git/GitHub.
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=0d0d0d&border=2a2a2a&ring=d4a84b&fire=d4a84b&currStreakLabel=d4a84b&currStreakNum=e8e2d0&sideNums=e8e2d0&sideLabels=d4a84b&dates=8a8a8a" alt="streak"/>
+## 02 · Selected work
 
-<br/><br/>
+> Products, not assignments.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=141414&height=90&text=01%20%20About&fontColor=d4a84b&fontSize=26&fontAlign=10&fontAlignY=40&desc=Hello%2C%20I%27m%20Nouran_Nasser.&descColor=8a8578&descSize=13&descAlign=14&descAlignY=68" width="100%" alt="01 About"/>
+| # | Project | What it is | Stack |
+|:-:|---------|------------|-------|
+| 01 | [**Contact-page-museum-theme**](https://github.com/IAM-NOURAN/Contact-page-musuem-theme) | Contact page with a museum theme | `HTML` `CSS` |
+| 02 | [**Web_Project**](https://github.com/huda-magdy/Web_Project) | Web project | `PHP` |
+| 03 | [**E-commerce_withAPI**](https://github.com/IAM-NOURAN/E-commerce_withAPI) | E-commerce site powered by an API | `CSS` `JavaScript` |
 
-</div>
+## 03 · Toolkit
 
-Frontend or full-stack engineer. Most of my work is in **CSS, JavaScript, SCSS**. Student by day, data explorer by night — currently learning **Python** and building things with the web.
+> The tools I reach for.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=141414&height=90&text=02%20%20Selected%20work&fontColor=d4a84b&fontSize=26&fontAlign=14&fontAlignY=40&desc=Products%2C%20not%20assignments.&descColor=8a8578&descSize=13&descAlign=14&descAlignY=68" width="100%" alt="02 Selected work"/>
-
-<a href="https://github.com/IAM-NOURAN/Contact-page-musuem-theme">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=110&text=Contact-page-museum-theme&fontColor=e8e2d0&fontSize=24&fontAlign=22&fontAlignY=38&desc=PROJECT%2001%20%C2%B7%20Contact%20page%20with%20museum%20theme%20%C2%B7%20HTML&descColor=d4a84b&descSize=12&descAlign=29&descAlignY=65" width="100%" alt="Contact-page-museum-theme"/>
-</a>
-
-<a href="https://github.com/huda-magdy/Web_Project">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=110&text=Web_Project&fontColor=e8e2d0&fontSize=24&fontAlign=10&fontAlignY=38&desc=PROJECT%2002%20%C2%B7%20Web%20project%20%C2%B7%20PHP&descColor=d4a84b&descSize=12&descAlign=17&descAlignY=65" width="100%" alt="Web_Project"/>
-</a>
-
-<a href="https://github.com/IAM-NOURAN/E-commerce_withAPI">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=110&text=E-commerce_withAPI&fontColor=e8e2d0&fontSize=24&fontAlign=16&fontAlignY=38&desc=PROJECT%2003%20%C2%B7%20E-commerce%20with%20API%20%C2%B7%20CSS&descColor=d4a84b&descSize=12&descAlign=23&descAlignY=65" width="100%" alt="E-commerce_withAPI"/>
-</a>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=141414&height=90&text=03%20%20Toolkit&fontColor=d4a84b&fontSize=26&fontAlign=9&fontAlignY=40&desc=The%20tools%20I%20reach%20for.&descColor=8a8578&descSize=13&descAlign=13&descAlignY=68" width="100%" alt="03 Toolkit"/>
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=js,python&theme=dark" alt="languages"/>
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,sass,react&theme=dark" alt="frontend"/>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=141414&height=90&text=04%20%20Commit%20log&fontColor=d4a84b&fontSize=26&fontAlign=11&fontAlignY=40&desc=A%20year%20of%20building.&descColor=8a8578&descSize=13&descAlign=12&descAlignY=68" width="100%" alt="04 Commit log"/>
-
-<img src="https://ghchart.rshah.org/d4a84b/IAM-NOURAN" width="95%" alt="contributions"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=141414&height=90&text=05%20%20Connect&fontColor=d4a84b&fontSize=26&fontAlign=9&fontAlignY=40&desc=Let%27s%20build%20something%20worth%20explaining.&descColor=8a8578&descSize=13&descAlign=19&descAlignY=68" width="100%" alt="05 Connect"/>
-
-<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/IAM--NOURAN-d4a84b?style=for-the-badge" alt="IAM-NOURAN"/></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=130&text=Nouran_Nasser&fontColor=d4a84b&fontSize=42&fontAlignY=42&desc=Student%20by%20day%20%E2%80%A2%20Data%20explorer%20by%20night&descColor=e8e2d0&descSize=14&descAlignY=68" width="100%" alt="footer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,react,python,git,github&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,sass,js,react,python,git,github&theme=light">
+  <img alt="toolkit" src="https://skillicons.dev/icons?i=html,css,sass,js,react,python,git,github&theme=light">
+</picture>
 
 </div>
+
+## 04 · Commit log
+
+> A year of building.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=0d0d0d&border=2a2a2a&ring=d4a84b&fire=d4a84b&currStreakLabel=d4a84b&currStreakNum=e8e2d0&sideNums=e8e2d0&sideLabels=d4a84b&dates=8a8578">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=fdf6e3&border=e0cf9f&ring=b8860b&fire=b8860b&currStreakLabel=8a5a00&currStreakNum=2a2118&sideNums=2a2118&sideLabels=8a5a00&dates=7a6a50">
+  <img alt="streak" src="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=fdf6e3&border=e0cf9f&ring=b8860b&fire=b8860b&currStreakLabel=8a5a00&currStreakNum=2a2118&sideNums=2a2118&sideLabels=8a5a00&dates=7a6a50">
+</picture>
+
+</div>
+
+## 05 · Now
+
+- 🌙 Exploring machine learning notebooks in Python (regression, classification, image filters)
+- ☀️ Building a React web app for organizing students' study schedules
+- 📚 Mastering Git / GitHub
+
+## 06 · Connect
+
+> Let's build something worth explaining.
+
+<div align="center">
+
+<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0d?style=for-the-badge&logo=github&logoColor=d4a84b" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-d4a84b?style=for-the-badge&logo=linkedin&logoColor=0d0d0d" alt="LinkedIn"/></a>
+
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:4a3510,100:0d0d0d&height=100&section=footer">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:e9d29a,100:fdf6e3&height=100&section=footer">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:e9d29a,100:fdf6e3&height=100&section=footer">
+</picture>
