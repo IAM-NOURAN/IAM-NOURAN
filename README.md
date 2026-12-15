@@ -4,20 +4,16 @@
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:f4f6f8,100:f2a2a7&height=130&section=header">
 </picture>
 
-<div align="center">
+<img align="left" hspace="24" width="240" alt="Nouran" src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=500&h=500&fit=cover&mask=circle&output=png">
 
-<img src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=500&h=500&fit=cover&mask=circle&output=png" width="260" alt="Nouran"/>
-
-<br/>
-
-<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=E5383B&center=true&vCenter=true&width=800&height=80&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
+<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=E5383B&vCenter=true&width=560&height=170&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
 
 <br/>
 
 <a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0f?style=for-the-badge&logo=github&logoColor=e62429" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-c8102e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
-</div>
+<br clear="left"/>
 
 <br/>
 
@@ -73,6 +69,14 @@ Most of my work is in **CSS, JavaScript and SCSS**, and I'm currently learning *
 
 <p align="center">
 <img alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IAM-NOURAN&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=7D8590">
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IAM-NOURAN/IAM-NOURAN/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/IAM-NOURAN/IAM-NOURAN/output/github-snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/IAM-NOURAN/IAM-NOURAN/output/github-snake.svg" width="100%">
+</picture>
 </p>
 
 ## 🕷️ 05 · Connect
