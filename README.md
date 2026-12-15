@@ -6,9 +6,13 @@
 
 <div align="center">
 
-<img src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=300&h=300&fit=cover&mask=circle&output=png" width="170" alt="Nouran"/>
+<img src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=500&h=500&fit=cover&mask=circle&output=png" width="260" alt="Nouran"/>
 
-<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=E5383B&center=true&vCenter=true&width=700&height=60&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Data+explorer+by+night;With+great+code+comes+great+PRs">
+<br/>
+
+<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=E5383B&center=true&vCenter=true&width=800&height=80&lines=Nouran_Nasser;Frontend+%2F+Full-stack+engineer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
+
+<br/>
 
 <a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0f?style=for-the-badge&logo=github&logoColor=e62429" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-c8102e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -19,9 +23,11 @@
 
 ## 🕷️ 01 · About
 
-> Hello, I'm **Nouran_Nasser**.
+> Hello World! 👋
 
-Frontend / full-stack developer. Most of my work is in **CSS, JavaScript and SCSS**. Currently learning **Python** and **Front-End**, building small projects while mastering Git/GitHub.
+Student by day, code explorer by night. Experimenting in software dev & mastering Git/GitHub one commit at a time ⚡
+
+Most of my work is in **CSS, JavaScript and SCSS**, and I'm currently learning **Python** and **Front-End**.
 
 ☀️ **By day** — studying and building web projects with HTML, CSS, SCSS, JavaScript and React.
 
@@ -32,12 +38,12 @@ Frontend / full-stack developer. Most of my work is in **CSS, JavaScript and SCS
 > Products, not assignments.
 
 <p align="center">
-<a href="https://github.com/IAM-NOURAN/Study_setup-"><img width="48%" alt="Study_setup" src="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Study_setup-&bg_color=0d0d0f&border_color=7a0f14&title_color=ff3b3b&text_color=e8e8ea&icon_color=ff3b3b&border_radius=12"></a>
-<a href="https://github.com/IAM-NOURAN/E-commerce_withAPI"><img width="48%" alt="E-commerce_withAPI" src="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=E-commerce_withAPI&bg_color=0d0d0f&border_color=7a0f14&title_color=ff3b3b&text_color=e8e8ea&icon_color=ff3b3b&border_radius=12"></a>
-<a href="https://github.com/nora-ro/SpotOn_flutter_proj"><img width="48%" alt="SpotOn_flutter_proj" src="https://github-readme-stats.vercel.app/api/pin/?username=nora-ro&repo=SpotOn_flutter_proj&show_owner=true&bg_color=0d0d0f&border_color=7a0f14&title_color=ff3b3b&text_color=e8e8ea&icon_color=ff3b3b&border_radius=12"></a>
-<a href="https://github.com/huda-magdy/Web_Project"><img width="48%" alt="Web_Project" src="https://github-readme-stats.vercel.app/api/pin/?username=huda-magdy&repo=Web_Project&show_owner=true&bg_color=0d0d0f&border_color=7a0f14&title_color=ff3b3b&text_color=e8e8ea&icon_color=ff3b3b&border_radius=12"></a>
-<a href="https://github.com/huda-magdy/Connect_4_Game"><img width="48%" alt="Connect_4_Game" src="https://github-readme-stats.vercel.app/api/pin/?username=huda-magdy&repo=Connect_4_Game&show_owner=true&bg_color=0d0d0f&border_color=7a0f14&title_color=ff3b3b&text_color=e8e8ea&icon_color=ff3b3b&border_radius=12"></a>
-<a href="https://github.com/nora-ro/Ball_running-Game"><img width="48%" alt="Ball_running-Game" src="https://github-readme-stats.vercel.app/api/pin/?username=nora-ro&repo=Ball_running-Game&show_owner=true&bg_color=0d0d0f&border_color=7a0f14&title_color=ff3b3b&text_color=e8e8ea&icon_color=ff3b3b&border_radius=12"></a>
+<a href="https://github.com/IAM-NOURAN/Study_setup-"><img width="48%" alt="Study_setup" src="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=Study_setup-&bg_color=00000000&border_color=B3121A&title_color=E5383B&text_color=7D8590&icon_color=E5383B&border_radius=12"></a>
+<a href="https://github.com/IAM-NOURAN/E-commerce_withAPI"><img width="48%" alt="E-commerce_withAPI" src="https://github-readme-stats.vercel.app/api/pin/?username=IAM-NOURAN&repo=E-commerce_withAPI&bg_color=00000000&border_color=B3121A&title_color=E5383B&text_color=7D8590&icon_color=E5383B&border_radius=12"></a>
+<a href="https://github.com/nora-ro/SpotOn_flutter_proj"><img width="48%" alt="SpotOn_flutter_proj" src="https://github-readme-stats.vercel.app/api/pin/?username=nora-ro&repo=SpotOn_flutter_proj&show_owner=true&bg_color=00000000&border_color=B3121A&title_color=E5383B&text_color=7D8590&icon_color=E5383B&border_radius=12"></a>
+<a href="https://github.com/huda-magdy/Web_Project"><img width="48%" alt="Web_Project" src="https://github-readme-stats.vercel.app/api/pin/?username=huda-magdy&repo=Web_Project&show_owner=true&bg_color=00000000&border_color=B3121A&title_color=E5383B&text_color=7D8590&icon_color=E5383B&border_radius=12"></a>
+<a href="https://github.com/huda-magdy/Connect_4_Game"><img width="48%" alt="Connect_4_Game" src="https://github-readme-stats.vercel.app/api/pin/?username=huda-magdy&repo=Connect_4_Game&show_owner=true&bg_color=00000000&border_color=B3121A&title_color=E5383B&text_color=7D8590&icon_color=E5383B&border_radius=12"></a>
+<a href="https://github.com/nora-ro/Ball_running-Game"><img width="48%" alt="Ball_running-Game" src="https://github-readme-stats.vercel.app/api/pin/?username=nora-ro&repo=Ball_running-Game&show_owner=true&bg_color=00000000&border_color=B3121A&title_color=E5383B&text_color=7D8590&icon_color=E5383B&border_radius=12"></a>
 </p>
 
 ## 🕷️ 03 · Toolkit
@@ -62,8 +68,11 @@ Frontend / full-stack developer. Most of my work is in **CSS, JavaScript and SCS
 > A year of building.
 
 <p align="center">
-<img alt="streak" src="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=0d0d0f&border=7a0f14&ring=ff3b3b&fire=ff6a3d&currStreakLabel=ff3b3b&currStreakNum=f4f6f8&sideNums=f4f6f8&sideLabels=ff3b3b&dates=8b949e&border_radius=12">
-<img alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IAM-NOURAN&layout=compact&hide_title=true&bg_color=0d0d0f&border_color=7a0f14&text_color=e8e8ea&title_color=ff3b3b&border_radius=12">
+<img alt="streak" src="https://github-readme-streak-stats.herokuapp.com/?user=IAM-NOURAN&background=00000000&hide_border=true&ring=E5383B&fire=FF6A3D&currStreakLabel=E5383B&currStreakNum=7D8590&sideNums=7D8590&sideLabels=E5383B&dates=7D8590&stroke=7D8590">
+</p>
+
+<p align="center">
+<img alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IAM-NOURAN&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=7D8590">
 </p>
 
 ## 🕷️ 05 · Connect
