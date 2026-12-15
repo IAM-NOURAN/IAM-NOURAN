@@ -4,11 +4,16 @@
   <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:f4f6f8,100:f2a2a7&height=130&section=header">
 </picture>
 
-<img align="left" hspace="24" width="240" alt="Nouran" src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=500&h=500&fit=cover&mask=circle&output=png">
+<img align="left" hspace="16" width="220" alt="Nouran" src="https://images.weserv.nl/?url=github.com/IAM-NOURAN.png&w=500&h=500&fit=cover&mask=circle&output=png">
 
-<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=E5383B&vCenter=true&width=560&height=170&lines=Nouran_Nasser;Software+Developer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
+<img alt="Nouran_Nasser" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=3000&pause=1000&color=E5383B&vCenter=true&width=460&height=150&lines=Nouran_Nasser;Software+Developer;Student+by+day;Code+explorer+by+night;With+great+code+comes+great+PRs">
 
 <br/>
+
+<a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0f?style=for-the-badge&logo=github&logoColor=e62429" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-c8102e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<br clear="left"/>
 
 <a href="https://github.com/IAM-NOURAN"><img src="https://img.shields.io/badge/GITHUB-0d0d0f?style=for-the-badge&logo=github&logoColor=e62429" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/nouran-nasser-525856299"><img src="https://img.shields.io/badge/LINKEDIN-c8102e?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
